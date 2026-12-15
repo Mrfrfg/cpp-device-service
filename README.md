@@ -1,4 +1,5 @@
 # Multithreaded TCP Device Service
+[![C++ CI](https://github.com/Mrfrfg/cpp-device-service/actions/workflows/ci.yml/badge.svg)](https://github.com/Mrfrfg/cpp-device-service/actions/workflows/ci.yml)
 
 一个使用 C++17 和 Linux Socket 实现的多线程设备数据服务。
 
