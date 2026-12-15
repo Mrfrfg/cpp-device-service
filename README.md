@@ -26,3 +26,18 @@
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug
 cmake --build build
+
+## 从 GitHub 恢复项目
+
+可以从 GitHub 克隆项目并重新构建：
+
+```bash
+git clone \
+    https://github.com/Mrfrfg/cpp-device-service.git \
+    lesson07-from-github
+
+cmake -S . -B build \
+    -DCMAKE_BUILD_TYPE=Debug
+
+cmake --build build
+ctest --test-dir build --output-on-failure
