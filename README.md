@@ -42,3 +42,30 @@ cmake -S . -B build \
 
 cmake --build build
 ctest --test-dir build --output-on-failure
+
+
+## Command examples
+
+Start the server:
+
+```bash
+./build/device_server
+
+##Set and read a device value:
+./build/device_client \
+    "SET sensor-01 21.5" \
+    "GET sensor-01"
+
+##Use a custom port:
+./build/device_server 9100
+
+./build/device_client \
+    --port 9100 \
+    "GET sensor-01"
+    
+##保存后检查：
+
+```bash
+git diff
+git diff --check
+
